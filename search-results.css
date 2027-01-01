@@ -1,0 +1,10 @@
+.bh-filter-panel {
+  position: fixed;
+  inset: auto 16px 16px auto;
+  z-index: 2147483000;
+}
+
+html[data-bh-filter-on] :is(li.job-card-wrapper, .job-card-box)[data-bh-result="reject"],
+html[data-bh-filter-on] :is(li.job-card-wrapper, .job-card-box):not([data-bh-result]):not(:is(li.job-card-wrapper, .job-card-box) :is(li.job-card-wrapper, .job-card-box)):has(:is(.job-name, .job-title a)) {
+  display: none !important;
+}
